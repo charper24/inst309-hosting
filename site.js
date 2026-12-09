@@ -1,4 +1,4 @@
-// Putting Your Project Online: helpers for the guide site.
+// Hosting Your Project Online: helpers for the guide site.
 // Everything in this file runs in the visitor's browser. Nothing is sent anywhere.
 (function () {
   'use strict';
@@ -16,6 +16,27 @@
       try { window.localStorage.removeItem(PREFIX + key); } catch (err) { /* storage is unavailable */ }
     }
   };
+
+  // ---------------------------------------------------------------
+  // 0. The menu button, shown on narrow screens
+  // ---------------------------------------------------------------
+  var head = document.querySelector('.site-head');
+  var menu = document.querySelector('.menu-btn');
+  function setMenu(open) {
+    head.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  if (head && menu) {
+    menu.addEventListener('click', function () {
+      setMenu(!head.classList.contains('open'));
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && head.classList.contains('open')) {
+        setMenu(false);
+        menu.focus();
+      }
+    });
+  }
 
   // ---------------------------------------------------------------
   // 1. Checklists on the quick-steps page

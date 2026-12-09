@@ -3,43 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Putting Your Project Online</title>
-<meta name="description" content="A short guide to publishing a files-only web project with GitHub Pages: quick steps, an annotated guide, prompts for an AI assistant, and how to add a domain of your own.">
+<title>Hosting Your Project Online</title>
+<meta name="description" content="A short guide to hosting a files-only web project with GitHub Pages: quick steps, explanations, pictures of how hosting works, other routes, prompts for an AI assistant, and how to add a domain of your own.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C6B46'/%3E%3Cpath d='M9 16l7-7 7 7M16 9v15' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@600;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<header class="site-head"><div class="in"><a class="brand" href="index.html">Putting Your Project Online</a>
-<nav class="site-nav" aria-label="Pages"><a href="index.html" aria-current="page">Start</a><a href="quick-steps.html">Quick steps</a><a href="guide.html">Annotated guide</a><a href="prompts.html">Prompts and tips</a><a href="domain.html">A domain of your own</a></nav></div></header>
+<header class="site-head"><div class="in"><a class="brand" href="index.html">Hosting Your Project Online</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Pages"><a href="index.html" aria-current="page">Start</a><a href="quick-steps.html">Quick steps</a><a href="guide.html">Steps explained</a><a href="how-it-works.html">How it works</a><a href="other-routes.html">Other routes</a><a href="prompts.html">Prompts and tips</a><a href="domain.html">Your own domain</a></nav></div></header>
 <div class="wrap mid">
 <header class="intro">
 <p class="eyebrow">INST309 &middot; Hosting workshop</p>
-<h1>Putting your project online</h1>
-<p class="lede">This site walks you through publishing a project that opens from <code>index.html</code>, so that it has a link anyone can open. It was published the same way: these pages are plain HTML, CSS and JavaScript files in a GitHub repository.</p>
-<div class="sample"><span class="k">Know this before you publish</span>
-<ol class="knowlist">
-<li><b>Your site will be public.</b> Anyone who has the link can open it.</li>
-<li><b>Its code and data can be read.</b> A browser has to download your files to run them, so any visitor can look at them.</li>
-<li><b>A private repository keeps the rest to yourself.</b> Your file list and its history stay hidden. That needs GitHub Pro, which is why Part A comes first.</li>
-</ol>
-<p>So the folder you publish holds only public or invented data, and no passwords or keys.</p>
-</div>
+<h1>Hosting your project online</h1>
+<p class="lede">Hosting gives your project a link that anyone can open. This site walks you through it for a project that opens from <code>index.html</code>. It was published the same way: these pages are plain HTML, CSS and JavaScript files in a GitHub repository.</p>
 </header>
-<div class="cards">
-<a class="card" href="quick-steps.html"><span class="n">Do it</span><h2>Quick steps</h2><p>The steps and nothing else, in four parts. Tick each one off as you go.</p><span class="go">Open the quick steps</span></a>
-<a class="card" href="guide.html"><span class="n">Understand it</span><h2>Annotated guide</h2><p>Four pictures that explain hosting, then every step with what is happening, why it matters and other ways to do it.</p><span class="go">Open the guide</span></a>
-<a class="card" href="prompts.html"><span class="n">Get help</span><h2>Prompts and tips</h2><p>Prompts to give your AI assistant so that the project is ready to host, with a button to copy each one.</p><span class="go">Open the prompts</span></a>
-<a class="card" href="domain.html"><span class="n">Optional</span><h2>A domain of your own</h2><p>Claim the free domain in the Student Developer Pack and point it at your site.</p><span class="go">Open the domain steps</span></a>
-</div>
-<section aria-labelledby="route-t">
+<section aria-labelledby="route-t" style="padding-top:26px">
 <h3 class="sub" id="route-t">The route</h3>
-<p class="subp">Part A has a wait in it, so start there. Part N is for anyone whose GitHub Pro is not active yet.</p>
-<nav class="jump" aria-label="Parts" style="border:0;padding-block:0 8px"><a href="quick-steps.html#part-a"><b>A</b>Get the Pack</a><a href="quick-steps.html#part-b"><b>B</b>Prepare your folder</a><a href="quick-steps.html#part-c"><b>C</b>Publish with GitHub Pages</a><a href="quick-steps.html#part-n" class="alt"><b>N</b>Or publish with Netlify</a><a href="quick-steps.html#part-d"><b>D</b>Update your site</a></nav>
+<p class="subp">Part A has a wait in it, so start there. You can publish in Part C before the Pack arrives.</p>
+<nav class="jump" aria-label="Parts" style="border:0;padding-block:0 4px"><a href="quick-steps.html#part-a"><b>A</b>Get the Pack</a><a href="quick-steps.html#part-b"><b>B</b>Prepare your folder</a><a href="quick-steps.html#part-c"><b>C</b>Publish with GitHub Pages</a><a href="quick-steps.html#part-d"><b>D</b>Update your site</a></nav>
 </section>
-<footer><p>Made for the INST309 hosting workshop, Fall 2026. This site is itself a files-only project: five HTML pages, one style sheet and one script, published with GitHub Pages. Hosting services change their screens and plans, so check a step against what you see.</p></footer>
+<section id="public-private" aria-labelledby="pp-t">
+<h2 id="pp-t">What is public and what is private</h2>
+<p class="lead">A hosted site is public. That is what hosting is for: anyone who has the link can open it, with no account and no sign-in. It is true of every site made of files, on every host. What you choose is whether the <b>repository</b> behind the site, which is your project folder on GitHub, is public as well.</p>
+<div class="plans">
+<div class="plan"><h3>With a free GitHub account</h3>
+<dl>
+<div><dt>Your site</dt><dd><span class="k-pill k-pub">PUBLIC</span><span>Anyone with the link can open it.</span></dd></div>
+<div><dt>Your repository</dt><dd><span class="k-pill k-pub">PUBLIC</span><span>Anyone can browse your files and their history on github.com.</span></dd></div>
+</dl>
+<p class="foot">Ready as soon as you have an account.</p></div>
+<div class="plan"><h3>With GitHub Pro, free in the Student Developer Pack</h3>
+<dl>
+<div><dt>Your site</dt><dd><span class="k-pill k-pub">PUBLIC</span><span>Anyone with the link can open it.</span></dd></div>
+<div><dt>Your repository</dt><dd><span class="k-pill k-priv">PRIVATE</span><span>Only you and the people you invite can browse it.</span></dd></div>
+</dl>
+<p class="foot">Arrives a few days after you apply.</p></div>
+</div>
+<ul class="notes">
+<li><b>Visitors can read what a page loads.</b> A browser has to download a page's code and data to run them, so anyone can look at them. Every website works this way.</li>
+<li><b>So publish only what can be public.</b> Your own code, public data such as nflverse, and invented data are all fine. Leave out passwords, keys, and data from a partner or a paid source.</li>
+<li><b>Rules come first.</b> If a course rule or a data agreement covers your project, follow it before this guide.</li>
+<li><b>A site for invited people only is a different job.</b> A free file host cannot limit who opens a site. <a href="other-routes.html#hidden-code">Other routes</a> lists what can.</li>
+</ul>
+</section>
+<section aria-labelledby="pages-t">
+<h3 class="sub" id="pages-t">What is on this site</h3>
+<div class="cards"><a class="card" href="quick-steps.html"><span class="n">Do it</span><h2>Quick steps</h2><p>The steps and nothing else, in four parts. Tick each one off as you go.</p><span class="go">Open the quick steps</span></a><a class="card" href="guide.html"><span class="n">Understand a step</span><h2>Steps explained</h2><p>The same steps, each with what is happening, why it matters and what to watch for.</p><span class="go">Open the explanations</span></a><a class="card" href="how-it-works.html"><span class="n">See the ideas</span><h2>How it works</h2><p>Five pictures: what a host does, who can see what, checkpoints and branches.</p><span class="go">Open the pictures</span></a><a class="card" href="other-routes.html"><span class="n">If the steps do not fit</span><h2>Other routes</h2><p>Publishing without GitHub, and projects that need Python, a back end or a secret key.</p><span class="go">Open the other routes</span></a><a class="card" href="prompts.html"><span class="n">Get help</span><h2>Prompts and tips</h2><p>Prompts to give your AI assistant so that the project is ready to host.</p><span class="go">Open the prompts</span></a><a class="card" href="domain.html"><span class="n">Optional</span><h2>Your own domain</h2><p>Claim the free domain in the Student Developer Pack and point it at your site.</p><span class="go">Open the domain steps</span></a></div>
+</section>
+<footer><p>Made for the INST309 hosting workshop, Fall 2026. This site is itself a files-only project: seven HTML pages, one style sheet and one script, published with GitHub Pages. Hosting services change their screens and plans, so check a step against what you see.</p></footer>
 </div>
 <script src="site.js"></script>
 </body>

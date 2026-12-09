@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Other Routes | Hosting Your Project Online</title>
+<meta name="description" content="Ways to host a project that the quick steps do not cover: Netlify without a repository, hosts that run Python or other server code, keeping an API key secret, and keeping a site hidden.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C6B46'/%3E%3Cpath d='M9 16l7-7 7 7M16 9v15' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<header class="site-head"><div class="in"><a class="brand" href="index.html">Hosting Your Project Online</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Pages"><a href="index.html">Start</a><a href="quick-steps.html">Quick steps</a><a href="guide.html">Steps explained</a><a href="how-it-works.html">How it works</a><a href="other-routes.html" aria-current="page">Other routes</a><a href="prompts.html">Prompts and tips</a><a href="domain.html">Your own domain</a></nav></div></header>
+<div class="wrap">
+<header class="intro">
+<p class="eyebrow">INST309 &middot; Hosting workshop &middot; Other routes</p>
+<h1>Other routes</h1>
+<p class="lede">The <a href="quick-steps.html">quick steps</a> publish a files-only project with GitHub Pages. This page covers what they leave out: publishing without GitHub, projects that need a server, and sites that have to stay hidden.</p>
+</header>
+<nav class="jump" aria-label="On this page"><a href="#options"><b>+</b>Where a project can go</a><a href="#part-n"><b>N</b>Publish with Netlify</a><a href="#part-s"><b>S</b>Projects that need a server</a><a href="#keys"><b>+</b>Secret keys</a><a href="#hidden-code"><b>+</b>Keeping a site hidden</a></nav>
+
+<section id="options" aria-labelledby="options-t">
+<div class="board-head"><span class="n">+</span><span class="tag">Compare</span><h2 id="options-t">Where a project can go</h2></div>
+<p class="lead">The quick steps use GitHub Pages. The others are sound choices too, and the right one depends on the project.</p>
+<div class="tablewrap"><table class="opts">
+<thead><tr><th scope="col">Option</th><th scope="col">What it is</th><th scope="col">A good choice when</th><th scope="col">Cost</th></tr></thead>
+<tbody>
+<tr class="group"><th colspan="4" scope="colgroup">For projects made only of files</th></tr>
+<tr><th scope="row">GitHub Pages <span class="tagused">Quick steps</span></th><td>Publishes the files in a GitHub repository.</td><td>You want your files, their history and the site in one place.</td><td>Free from a public repository. Publishing from a private one needs GitHub Pro, which the Pack includes.</td></tr>
+<tr><th scope="row">Netlify <span class="tagused">Part N</span></th><td>Publishes a folder that you drag onto a web page.</td><td>You want the shortest route, or no repository at all.</td><td>Free plan.</td></tr>
+<tr><th scope="row">Cloudflare Pages, Vercel</th><td>File hosts like the two above. Both can also publish from a GitHub repository.</td><td>You already use one of them, or a later project is built with a framework they support.</td><td>Free plans.</td></tr>
+<tr class="group"><th colspan="4" scope="colgroup">For projects with code that runs on a server <span class="tagused">Part S</span></th></tr>
+<tr><th scope="row">Streamlit Community Cloud</th><td>Runs a Python app from a GitHub repository.</td><td>The project is a Python script and you want a link without writing a web page.</td><td>Free. One private app and any number of public ones.</td></tr>
+<tr><th scope="row">A serverless function</th><td>A small piece of code that the host runs when your page calls it. Netlify, Vercel and Cloudflare all offer them.</td><td>A files-only page needs one job done on a server, such as a call that uses a secret key.</td><td>Free plans with limits on use.</td></tr>
+<tr><th scope="row">An app platform</th><td>A service that runs your server program from a repository, such as Heroku or Microsoft Azure.</td><td>You already have a server, such as a Flask or Node app.</td><td>A monthly fee. The Pack includes credit for Heroku and for Azure.</td></tr>
+<tr><th scope="row">A hosted database and sign-in</th><td>A service your page talks to for saved data and accounts, such as Firebase or Appwrite.</td><td>The project has to save data for many users, or needs accounts.</td><td>No-cost plans to start. The Pack includes Appwrite's Education plan.</td></tr>
+<tr><th scope="row">A rented server (VPS)</th><td>A whole computer that you rent, set up and keep secure.</td><td>You need to run your own server software.</td><td>A monthly fee. DigitalOcean's student credit is no longer in the Pack. It ended in 2026.</td></tr>
+<tr class="group"><th colspan="4" scope="colgroup">Without hosting</th></tr>
+<tr><th scope="row">Box and a recorded demo</th><td>You submit the project files and a recording of the project in use.</td><td>The project uses data that cannot be public, or it needs a server and you do not want to set one up.</td><td>Nothing.</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="part alt" id="part-n" aria-labelledby="part-n-t">
+<div class="board-head"><span class="n">N</span><span class="tag">Part N &middot; About 5 minutes. Needs a free Netlify account and no repository.</span><h2 id="part-n-t">Publish with Netlify instead</h2></div>
+<p class="lead">Netlify is a file host like GitHub Pages. It takes a folder directly, so there is no repository and nothing about your source goes on GitHub.</p>
+<div class="asteps"><div class="astep" id="n1"><div class="do"><h3><span class="sid">N1</span><span class="t">Create a free Netlify account and sign in.</span></h3><p>Go to <code>app.netlify.com</code>.</p></div><dl class="ann"><div><dt class="why">Why</dt><dd>A folder uploaded without an account sits behind a temporary password until someone claims it, and is removed if nobody does. Signing in first avoids that.</dd></div></dl></div><div class="astep" id="n2"><div class="do"><h3><span class="sid">N2</span><span class="t">Drag your project folder onto the Drop page.</span></h3><p>Open <code>app.netlify.com/drop</code> and drag the folder in. <code>index.html</code> should be at the top level of that folder.</p></div><dl class="ann"><div><dt class="what">What is happening</dt><dd>Netlify copies the folder and gives it an address that ends in <code>netlify.app</code>.</dd></div><div><dt class="watch">Watch for</dt><dd>Keep the folder under about 50 MB, with no single file over 10 MB.</dd></div><div><dt class="other">Other ways</dt><dd>Cloudflare Pages has a similar direct upload.</dd></div></dl></div><div class="astep" id="n3"><div class="do"><h3><span class="sid">N3</span><span class="t">Make sure the project is public.</span></h3><p>On a new Netlify account a project can start out private, which means only you can open it. Open Project configuration, then General, Visitor access and Project visibility. If it does not say Public, choose Edit visibility, select Public and save.</p></div><dl class="ann"><div><dt class="what">What is happening</dt><dd>While a project is private, a visitor has to sign in to Netlify as you. That makes it a good way to check the site before anyone else can see it.</dd></div><div><dt class="why">Why</dt><dd>Netlify made private the starting point for accounts created from July 28, 2026.</dd></div><div><dt class="other">Other ways</dt><dd>Letting invited people into a private project, or setting a shared password, needs Netlify's paid Pro plan.</dd></div></dl></div><div class="astep" id="n4"><div class="do"><h3><span class="sid">N4</span><span class="t">Open the link, check it, then share it.</span></h3><p>Open the <code>netlify.app</code> address on your phone. You can rename the project in its settings for a readable address. Then add the link to your Box submission.</p></div><dl class="ann"><div><dt class="what">What is happening</dt><dd>With Netlify the source folder stays on your laptop. Only the published files are online, and they are public.</dd></div><div><dt class="watch">Watch for</dt><dd>This route has no commit history on GitHub. Netlify keeps your earlier uploads and can go back to one.</dd></div><div><dt class="other">Other ways</dt><dd>You can stay on Netlify, or publish the same folder later with Part C of the <a href="quick-steps.html#part-c">quick steps</a>.</dd></div></dl></div></div>
+</section>
+
+<section class="part alt" id="part-s" aria-labelledby="part-s-t">
+<div class="board-head"><span class="n">S</span><span class="tag">Part S &middot; For projects that run Python or other back-end code, use a secret key, or save data for several people.</span><h2 id="part-s-t">If your project needs a server</h2></div>
+<p class="lead">A file host sends files and nothing more. It cannot run Python, keep a key secret or store what visitors enter. Those jobs need a host that runs code. <a href="how-it-works.html#kinds">Picture 2</a> shows the difference.</p>
+<div class="asteps"><div class="astep" id="s1"><div class="do"><h3><span class="sid">S1</span><span class="t">Decide whether you need a link.</span></h3><p>A project that needs a server can be submitted in Box with a recorded demo. That is a complete submission.</p></div><dl class="ann"><div><dt class="why">Why</dt><dd>Hosting code that runs on a server takes more work than hosting files, and the course accepts project files in place of a link.</dd></div></dl></div><div class="astep" id="s2"><div class="do"><h3><span class="sid">S2</span><span class="t">Name what the server is for.</span></h3><p>There are four common reasons: running Python, keeping an API key secret, saving data that several people share, and signing people in. Your reason decides the kind of host.</p></div><dl class="ann"><div><dt class="what">What is happening</dt><dd>A server is a computer that runs your code for each visitor and sends back only the result. Visitors do not receive the code.</dd></div><div><dt class="other">Other ways</dt><dd>A small Python tool can often be rewritten as JavaScript in one HTML file and published with the quick steps. A late rewrite can introduce errors, so test it against the original.</dd><dd><a href="prompts.html#prompt-1">Prompt 1</a> asks your assistant what in the project needs a server.</dd></div></dl></div><div class="astep" id="s3"><div class="do"><h3><span class="sid">S3</span><span class="t">Pick the lightest host that does the job.</span></h3><p>Use <a href="#options">the table above</a>, and start from the first row that fits. Lighter hosts cost less and leave you less to maintain.</p></div><dl class="ann"><div><dt class="what">What is happening</dt><dd><b>Streamlit Community Cloud</b> fits a Python script that makes charts and tables. It is free, deploys straight from a GitHub repository and needs no HTML. The app has to be written with the Streamlit library.</dd><dd><b>A serverless function</b> fits a files-only page that needs one job done on a server, such as a call that uses a secret key. The page stays as it is and gains one small function.</dd><dd><b>An app platform</b> fits a server program you already have, such as a Flask or Node app. Heroku and Microsoft Azure both have credit in the Pack.</dd></div><div><dt class="watch">Watch for</dt><dd>Heroku's student offer asks for a payment card to verify the account. Azure's does not. Both are for students aged 18 and over.</dd><dd>DigitalOcean's student credit left the Pack in 2026. Older guides still mention it.</dd></div></dl></div><div class="astep" id="s4"><div class="do"><h3><span class="sid">S4</span><span class="t">Keep secrets out of the repository.</span></h3><p>Put keys in a file named <code>.env</code> on your laptop, list <code>.env</code> in a file named <code>.gitignore</code>, and enter the same values in the host's settings as environment variables.</p></div><dl class="ann"><div><dt class="what">What is happening</dt><dd>An environment variable is a named value that the host hands to your code when it runs. It appears in neither the repository nor the page.</dd></div><div><dt class="watch">Watch for</dt><dd>A key that was ever committed is leaked, because the history keeps it after you delete the file. Replace it at the provider.</dd></div></dl></div><div class="astep" id="s5"><div class="do"><h3><span class="sid">S5</span><span class="t">Deploy from the repository, then read the logs.</span></h3><p>Connect the host to your GitHub repository and let it build. When something fails, the reason is in the host's build log or server log, not in the browser.</p></div><dl class="ann"><div><dt class="what">What is happening</dt><dd>Most hosts deploy again each time you commit to main, the way GitHub Pages does.</dd><dd>On Streamlit Community Cloud: sign in at <code>share.streamlit.io</code> with your GitHub account, choose Create app, pick the repository and the main file, and deploy. An app from a private repository starts out private, and each account can have one private app and any number of public ones.</dd></div><div><dt class="watch">Watch for</dt><dd>A library missing from <code>requirements.txt</code>, or from <code>package.json</code> in a Node project, is the usual reason a first deploy fails.</dd></div></dl></div></div>
+</section>
+
+<section id="keys" aria-labelledby="keys-t">
+<div class="board-head"><span class="n">+</span><span class="tag">Projects that call an AI service</span><h2 id="keys-t">How a secret key stays secret</h2></div>
+<ul class="notes">
+<li><b>The key lives on the server.</b> Your page calls your own address, such as <code>/api/ask</code>. A small function there adds the key and calls the AI service, so the key does not reach the browser.</li>
+<li><b>Your address is a public door.</b> Anyone who finds it can call it and use your allowance. Set a spending limit at the provider, and cap how much one request can ask for.</li>
+<li><b>A committed key is a leaked key.</b> The history keeps it after you delete the file. Replace it at the provider.</li>
+<li><b>Data rules still apply.</b> A tool that sends what a visitor types to an AI service is sending that data to the service.</li>
+</ul>
+</section>
+
+<section id="hidden-code" aria-labelledby="hidden-t">
+<div class="board-head"><span class="n">+</span><span class="tag">Privacy</span><h2 id="hidden-t">If the site or its code has to stay hidden</h2></div>
+<p class="lead">A file host cannot do this, because the code has to reach the visitor. These are the alternatives.</p>
+<div class="tablewrap"><table class="opts">
+<thead><tr><th scope="col">Alternative</th><th scope="col">How it works</th><th scope="col">Who can read the code</th><th scope="col">What it takes</th></tr></thead>
+<tbody>
+<tr><th scope="row">Do not publish a site</th><td>Submit the project in Box with a recorded demo, or give the folder to the people who need it.</td><td>Only the people you give it to.</td><td>Nothing.</td></tr>
+<tr><th scope="row">Run the code on a server</th><td>A server sends visitors results, not code. See Part S.</td><td>You, if the repository is private. Some hosts, such as Streamlit, can also limit an app to viewers you invite.</td><td>A version of the project that runs on a server.</td></tr>
+<tr><th scope="row">Put a sign-in in front of the site</th><td>Visitors have to sign in or enter a password before the site loads.</td><td>Only the people you let in. They still receive the code once inside.</td><td>A paid plan. Netlify's shared password and invited viewers need its Pro plan, and GitHub offers private sites only on its Enterprise plan. A free Netlify account can keep a project private, but then only you can open it.</td></tr>
+</tbody></table></div>
+</section>
+<footer><p>Made for the INST309 hosting workshop, Fall 2026. This site is itself a files-only project: seven HTML pages, one style sheet and one script, published with GitHub Pages. Hosting services change their screens and plans, so check a step against what you see.</p></footer>
+</div>
+<script src="site.js"></script>
+</body>
+</html>

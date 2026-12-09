@@ -3,24 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prompts and Tips | Putting Your Project Online</title>
-<meta name="description" content="Prompts to give an AI assistant when preparing a web project for hosting: relative paths, file names, private information, invented data, debugging a live site and writing a README.">
+<title>Prompts and Tips | Hosting Your Project Online</title>
+<meta name="description" content="Prompts to give an AI assistant when preparing a web project for hosting: relative paths, file names, private information, sample data, debugging a live site and writing a README.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C6B46'/%3E%3Cpath d='M9 16l7-7 7 7M16 9v15' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@600;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<header class="site-head"><div class="in"><a class="brand" href="index.html">Putting Your Project Online</a>
-<nav class="site-nav" aria-label="Pages"><a href="index.html">Start</a><a href="quick-steps.html">Quick steps</a><a href="guide.html">Annotated guide</a><a href="prompts.html" aria-current="page">Prompts and tips</a><a href="domain.html">A domain of your own</a></nav></div></header>
+<header class="site-head"><div class="in"><a class="brand" href="index.html">Hosting Your Project Online</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Pages"><a href="index.html">Start</a><a href="quick-steps.html">Quick steps</a><a href="guide.html">Steps explained</a><a href="how-it-works.html">How it works</a><a href="other-routes.html">Other routes</a><a href="prompts.html" aria-current="page">Prompts and tips</a><a href="domain.html">Your own domain</a></nav></div></header>
 <div class="wrap mid">
 <header class="intro">
 <p class="eyebrow">INST309 &middot; Hosting workshop &middot; Prompts and tips</p>
 <h1>Prompts and tips</h1>
 <p class="lede">If you built your project with an AI assistant, it can also get the project ready to host. These prompts ask for the checks that matter before and after you publish. Copy one, fill in the parts in brackets, and read the answer before you accept any change.</p>
 <div class="caution"><span class="k">Before you paste anything</span>
-<p>Do not give an AI tool partner or licensed data, passwords or keys. Take them out of your files first. If you are not sure whether something is allowed, ask your instructors before you paste it.</p></div>
+<p>Do not give an AI tool partner or licensed data, passwords or keys. Take them out of your files first. Public data and your own code are fine. If you are not sure whether something is allowed, ask your instructors before you paste it.</p></div>
 <div class="fillbox"><span class="k">Fill in your details</span>
 <p>The prompts below will include them. They are saved in this browser only.</p>
 <div class="row">
@@ -33,7 +35,7 @@
 </header>
 <section aria-label="Before you upload"><h3 class="sub">Before you upload</h3><div class="pgroup">
 <article class="prompt" id="prompt-1">
-<div class="ph"><h3><span class="sid">1</span><span>Can this project be hosted as files?</span></h3><p class="when">Start here. The answer tells you whether Part C will work for your project, or whether you need Part P.</p></div>
+<div class="ph"><h3><span class="sid">1</span><span>Can this project be hosted as files?</span></h3><p class="when">Start here. The answer tells you whether the quick steps will work for your project, or whether it needs a server.</p></div>
 <pre id="prompt-1-text">I want to publish this project as a static website on GitHub Pages. That means only HTML, CSS, JavaScript and data files, served exactly as they are, with no build step and nothing running on a server.
 
 Look through the project and tell me:
@@ -42,13 +44,13 @@ Look through the project and tell me:
 3. The smallest change that would remove each of those needs.
 
 Do not change any files yet.</pre>
-<div class="pf"><p class="check"><b>In the answer:</b> A project that opens when you double-click index.html almost always passes. If the answer lists a secret key, read picture 2 in the guide before you go further.</p><button class="copy" type="button" data-copy="prompt-1-text">Copy prompt 1</button></div>
+<div class="pf"><p class="check"><b>In the answer:</b> A project that opens when you double-click index.html almost always passes. If the answer lists a server or a secret key, read Other routes before you go further.</p><button class="copy" type="button" data-copy="prompt-1-text">Copy prompt 1</button></div>
 </article>
 <article class="prompt" id="prompt-2">
 <div class="ph"><h3><span class="sid">2</span><span>Make every file reference local and relative</span></h3><p class="when">The most common reason a project works on a laptop and breaks online.</p></div>
 <pre id="prompt-2-text">I am publishing this project on GitHub Pages at https://<span data-fill="user">USERNAME</span>.github.io/<span data-fill="repo">REPOSITORY</span>/. The site lives in a folder of that address, so every reference between my files has to be a relative path inside the project folder.
 
-Go through every file and list each reference to another file: script src, link href, img src, CSS url(), fetch and XMLHttpRequest calls, audio and video sources, and import statements. Sort them into four groups:
+Go through every file, including the ones in subfolders, and list each reference to another file: script src, link href, img src, CSS url(), fetch and XMLHttpRequest calls, audio and video sources, and import statements. Sort them into four groups:
 a. Relative paths inside the folder.
 b. Paths on my computer, such as C:\Users\..., /Users/... or file://.
 c. Paths that start with a slash, such as /style.css.
@@ -59,33 +61,33 @@ Rewrite every b and c as a relative path that works from the file that uses it. 
 </article>
 <article class="prompt" id="prompt-3">
 <div class="ph"><h3><span class="sid">3</span><span>Match file names exactly</span></h3><p class="when">Use it if images, styles or data are missing after you publish.</p></div>
-<pre id="prompt-3-text">GitHub Pages treats capital and small letters as different, so Logo.PNG and logo.png are two different files. Here are the files in my project folder:
+<pre id="prompt-3-text">GitHub Pages treats capital and small letters as different, so Logo.PNG and logo.png are two different files. Here are the files in my project folder, with the subfolder each one is in:
 
-<span class="blank">[paste the list of file names]</span>
+<span class="blank">[paste the list of file names with their folders]</span>
 
-Compare every file reference in my code with that list. Report each reference whose spelling or capitalization does not match a file exactly, and each file that nothing refers to. Then suggest lowercase names with hyphens for any file that has spaces or capital letters, and show which references I would have to update.</pre>
+Compare every file reference in my code with that list. Report each reference whose folder, spelling or capitalization does not match a file exactly, and each file that nothing refers to. Then suggest lowercase names with hyphens for any file or folder that has spaces or capital letters, and show which references I would have to update.</pre>
 <div class="pf"><p class="check"><b>In the answer:</b> Files that nothing refers to are candidates to leave out of the upload.</p><button class="copy" type="button" data-copy="prompt-3-text">Copy prompt 3</button></div>
 </article>
 <article class="prompt" id="prompt-4">
-<div class="ph"><h3><span class="sid">4</span><span>Make index.html the entry point</span></h3><p class="when">Use it if your main page has another name.</p></div>
-<pre id="prompt-4-text">The main page of my project is called <span class="blank">[current file name]</span>. A web host looks for a file named index.html. Rename the main page to index.html and update every link, in every file, that points to the old name. List each change. Do not change anything else.</pre>
+<div class="ph"><h3><span class="sid">4</span><span>Make index.html the entry point</span></h3><p class="when">Use it if your main page has another name or sits inside a subfolder.</p></div>
+<pre id="prompt-4-text">The main page of my project is <span class="blank">[current folder and file name]</span>. A web host looks for a file named index.html at the top level of the project folder. Rename or move the main page so that it is index.html at the top level, and update every path that changes as a result, in every file. List each change. Do not change anything else.</pre>
 <div class="pf"><p class="check"><b>In the answer:</b> Afterwards, double-click index.html and click through every link.</p><button class="copy" type="button" data-copy="prompt-4-text">Copy prompt 4</button></div>
 </article>
 <article class="prompt" id="prompt-5">
 <div class="ph"><h3><span class="sid">5</span><span>Find anything that should not be public</span></h3><p class="when">Run it after you have taken partner and licensed data out yourself.</p></div>
 <pre id="prompt-5-text">This project is about to be published where anyone can read every file, including the JavaScript and the data. Search all the files and list, with the file and line:
 1. API keys, tokens and passwords.
-2. Names, email addresses or phone numbers of real people.
-3. Data that looks real instead of invented.
+2. Names, email addresses or phone numbers of people who are not public figures.
+3. Data that may not be mine to share, such as data from a partner, a paid source or a private spreadsheet.
 4. Comments or notes that I would not want a stranger to read.
 5. Images or text that I may not have permission to publish.
 
 Do not remove anything. I will decide what to do with each item.</pre>
-<div class="pf"><p class="check"><b>In the answer:</b> You decide what stays. An assistant cannot know what your course rules or a license allow.</p><button class="copy" type="button" data-copy="prompt-5-text">Copy prompt 5</button></div>
+<div class="pf"><p class="check"><b>In the answer:</b> You decide what stays. Public data, such as nflverse, is fine to publish with credit. An assistant cannot know what your course rules or a license allow.</p><button class="copy" type="button" data-copy="prompt-5-text">Copy prompt 5</button></div>
 </article>
 <article class="prompt" id="prompt-6">
-<div class="ph"><h3><span class="sid">6</span><span>Replace real data with invented data</span></h3><p class="when">Use it when the project needs data to show and the real data cannot be published.</p></div>
-<pre id="prompt-6-text">My project needs sample data, and none of it can be real. Each record has these fields, described in my own words:
+<div class="ph"><h3><span class="sid">6</span><span>Swap restricted data for invented data<span class="opt">Optional</span></span></h3><p class="when">Skip this if your data is public, such as nflverse play-by-play. Public data can be published as it is, with credit to its source. Use this prompt only when the project needs data to show and the real data cannot be published.</p></div>
+<pre id="prompt-6-text">My project needs sample data, because the real data cannot be published. Each record has these fields, described in my own words:
 
 <span class="blank">[describe each field, for example: down from 1 to 4, yards to go, run or pass, yards gained]</span>
 
@@ -99,10 +101,10 @@ Write <span class="blank">[number]</span> invented records with realistic values
 What I see: <span class="blank">[describe it]</span>
 Errors in the browser console (press F12, then choose Console): <span class="blank">[paste them]</span>
 Files marked 404 in the Network tab: <span class="blank">[paste their addresses]</span>
-Files at the top level of my repository: <span class="blank">[paste the list]</span>
+Files and folders at the top level of my repository: <span class="blank">[paste the list]</span>
 
 Tell me the most likely cause and the exact change to make. If you need more information, ask me for it before you guess.</pre>
-<div class="pf"><p class="check"><b>In the answer:</b> A 404 on a file that you can see in your repository usually means a path or a capital letter is wrong.</p><button class="copy" type="button" data-copy="prompt-7-text">Copy prompt 7</button></div>
+<div class="pf"><p class="check"><b>In the answer:</b> A 404 on a file that you can see in your repository usually means a path, a folder or a capital letter is wrong.</p><button class="copy" type="button" data-copy="prompt-7-text">Copy prompt 7</button></div>
 </article>
 <article class="prompt" id="prompt-8">
 <div class="ph"><h3><span class="sid">8</span><span>Check the page on a phone</span></h3><p class="when">Use it if the site is hard to use on a small screen.</p></div>
@@ -111,19 +113,19 @@ Tell me the most likely cause and the exact change to make. If you need more inf
 </article></div></section><section aria-label="Finishing"><h3 class="sub">Finishing</h3><div class="pgroup">
 <article class="prompt" id="prompt-9">
 <div class="ph"><h3><span class="sid">9</span><span>Write the README</span></h3><p class="when">The README is the first thing someone sees in your repository, and the place for your link.</p></div>
-<pre id="prompt-9-text">Write a short README.md for this project in plain language. Cover what it does, who it is for, what data it uses and that the data is invented, how I checked that it works, and what AI helped with. Include this line for the live site: https://<span data-fill="user">USERNAME</span>.github.io/<span data-fill="repo">REPOSITORY</span>/. No badges and no installation section.</pre>
+<pre id="prompt-9-text">Write a short README.md for this project in plain language. Cover what it does, who it is for, what data it uses and where that data comes from, how I checked that it works, and what AI helped with. Include this line for the live site: https://<span data-fill="user">USERNAME</span>.github.io/<span data-fill="repo">REPOSITORY</span>/. No badges and no installation section.</pre>
 <div class="pf"><p class="check"><b>In the answer:</b> Correct anything it guessed. You know how you checked the project and what the AI did.</p><button class="copy" type="button" data-copy="prompt-9-text">Copy prompt 9</button></div>
 </article>
 <article class="prompt" id="prompt-10">
-<div class="ph"><h3><span class="sid">10</span><span>Label the sample data on the page</span></h3><p class="when">So that a visitor does not mistake invented numbers for real ones.</p></div>
-<pre id="prompt-10-text">Add one clearly visible line near the top of the page that says the data shown is invented sample data. Match the existing style of the page. Do not change anything else.</pre>
+<div class="ph"><h3><span class="sid">10</span><span>Say on the page where the data comes from</span></h3><p class="when">So that a visitor knows whether the numbers are real, and whom to credit.</p></div>
+<pre id="prompt-10-text">Add one clearly visible line near the top of the page that says where the data comes from: <span class="blank">[for example: Data from nflverse, CC BY 4.0. Or: The data shown is invented sample data.]</span> Match the existing style of the page. Do not change anything else.</pre>
 <div class="pf"><p class="check"><b>In the answer:</b> Read the line as a stranger would. It should be hard to miss.</p><button class="copy" type="button" data-copy="prompt-10-text">Copy prompt 10</button></div>
 </article></div></section>
 <section aria-labelledby="tips-t">
 <h3 class="sub" id="tips-t">Working with an assistant on hosting</h3>
 <ul class="notes"><li><b>Say where the site will live.</b> An assistant gives better answers when it knows the site will be served from a folder, at an address like <span class="addr">https://<span data-fill="user">USERNAME</span>.github.io/<span data-fill="repo">REPOSITORY</span>/</span>, with no build step.</li><li><b>Ask for a list before a change.</b> &ldquo;Do not change any files yet&rdquo; lets you read the plan first.</li><li><b>Make one change at a time.</b> Reload the page after each one. When it works, commit, so that you have a checkpoint to return to.</li><li><b>Ask it to explain.</b> You will have to explain the project in your presentation. &ldquo;Explain what you changed and why&rdquo; costs one line.</li><li><b>Decline the extras.</b> If it proposes a framework, a build tool, a server or a paid service, reply: &ldquo;Keep it as plain HTML, CSS and JavaScript files with no build step.&rdquo;</li><li><b>Trust the screen over the assistant.</b> Hosting services change their menus. If the assistant describes a button you cannot find, go by what you see and by the guide.</li></ul>
 </section>
-<footer><p>Made for the INST309 hosting workshop, Fall 2026. This site is itself a files-only project: five HTML pages, one style sheet and one script, published with GitHub Pages. Hosting services change their screens and plans, so check a step against what you see.</p></footer>
+<footer><p>Made for the INST309 hosting workshop, Fall 2026. This site is itself a files-only project: seven HTML pages, one style sheet and one script, published with GitHub Pages. Hosting services change their screens and plans, so check a step against what you see.</p></footer>
 </div>
 <script src="site.js"></script>
 </body>
