@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick Steps | Putting Your Project Online</title>
+<meta name="description" content="Step-by-step instructions for publishing a files-only web project: the Student Developer Pack, preparing the folder, GitHub Pages or Netlify, and updating the site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C6B46'/%3E%3Cpath d='M9 16l7-7 7 7M16 9v15' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head"><div class="in"><a class="brand" href="index.html">Putting Your Project Online</a>
+<nav class="site-nav" aria-label="Pages"><a href="index.html">Start</a><a href="quick-steps.html" aria-current="page">Quick steps</a><a href="guide.html">Annotated guide</a><a href="prompts.html">Prompts and tips</a><a href="domain.html">A domain of your own</a></nav></div></header>
+<div class="wrap q">
+<header class="intro">
+<p class="eyebrow">INST309 &middot; Hosting workshop &middot; Quick steps</p>
+<h1>Publish your project</h1>
+<p class="lede">These steps take a project that opens from <code>index.html</code> and put it at a link anyone can open. Tick each step as you finish it. Your ticks are saved in this browser. Every step has a <b>Why?</b> link to its notes in the <a href="guide.html">annotated guide</a>.</p>
+<div class="sample"><span class="k">Know this before you publish</span>
+<ol class="knowlist">
+<li><b>Your site will be public.</b> Anyone who has the link can open it.</li>
+<li><b>Its code and data can be read.</b> A browser has to download your files to run them, so any visitor can look at them.</li>
+<li><b>A private repository keeps the rest to yourself.</b> Your file list and its history stay hidden. That needs GitHub Pro, which is why Part A comes first.</li>
+</ol>
+<p>So the folder you publish holds only public or invented data, and no passwords or keys.</p>
+</div>
+</header>
+<nav class="jump" aria-label="Parts"><a href="#part-a"><b>A</b>Get the Pack</a><a href="#part-b"><b>B</b>Prepare your folder</a><a href="#part-c"><b>C</b>Publish with GitHub Pages</a><a href="#part-n" class="alt"><b>N</b>Or publish with Netlify</a><a href="#part-d"><b>D</b>Update your site</a><a href="#fixes"><b>?</b>If the page does not load</a></nav>
+<main class="qmain">
+
+<section class="qpart" id="part-a" aria-labelledby="part-a-t">
+<div class="part-head"><span class="pl">A</span><h2 id="part-a-t">Get the Student Developer Pack</h2><p class="time">About 10 minutes to apply. Approval and access can take a few days, so start here.</p><span class="prog" data-prog="a" aria-live="polite"></span></div>
+<ol class="qsteps chk"><li><input type="checkbox" id="chk-a1" data-step="a1" data-part="a" aria-label="Step A1 done"><span class="sid">A1</span><div><b>Sign in to GitHub.</b><span>New to GitHub? Create an account at <code>github.com/signup</code> with your UMD email and verify it. If you already have an account, add your UMD email under Settings, then Emails. <a class="why" href="guide.html#a1">Why?</a></span></div></li><li><input type="checkbox" id="chk-a2" data-step="a2" data-part="a" aria-label="Step A2 done"><span class="sid">A2</span><div><b>Turn on two-factor authentication.</b><span>Open Settings, then Password and authentication. Use an authenticator app or the GitHub Mobile app, and save the recovery codes. <a class="why" href="guide.html#a2">Why?</a></span></div></li><li><input type="checkbox" id="chk-a3" data-step="a3" data-part="a" aria-label="Step A3 done"><span class="sid">A3</span><div><b>Enter your name for billing.</b><span>Open Settings, then Billing and licensing, then Payment information. Enter your legal name as UMD has it. No card is needed. <a class="why" href="guide.html#a3">Why?</a></span></div></li><li><input type="checkbox" id="chk-a4" data-step="a4" data-part="a" aria-label="Step A4 done"><span class="sid">A4</span><div><b>Apply.</b><span>Open <code>github.com/settings/education/benefits</code> and choose Start an application. Apply as a student at the University of Maryland with your UMD email, complete the form and submit it. If the form asks for proof, upload a photo of your student ID that shows a current date, your class schedule or an enrollment letter. <a class="why" href="guide.html#a4">Why?</a></span></div></li><li><input type="checkbox" id="chk-a5" data-step="a5" data-part="a" aria-label="Step A5 done"><span class="sid">A5</span><div><b>Wait for approval, then for GitHub Pro.</b><span>GitHub emails you when you are approved. Pro can take up to 72 hours more to appear. Your status shows on the page where you applied. Go on to Part B while you wait. <a class="why" href="guide.html#a5">Why?</a></span></div></li></ol>
+<p class="more">What is happening, why, and other ways: <a href="guide.html#part-a">annotated guide, Part A</a></p>
+</section>
+<section class="qpart" id="part-b" aria-labelledby="part-b-t">
+<div class="part-head"><span class="pl">B</span><h2 id="part-b-t">Prepare your folder</h2><p class="time">About 10 minutes.</p><span class="prog" data-prog="b" aria-live="polite"></span></div>
+<ol class="qsteps chk"><li><input type="checkbox" id="chk-b1" data-step="b1" data-part="b" aria-label="Step B1 done"><span class="sid">B1</span><div><b>Put everything in one folder.</b><span>Name the main page <code>index.html</code>, in lowercase. <a class="why" href="guide.html#b1">Why?</a></span></div></li><li><input type="checkbox" id="chk-b2" data-step="b2" data-part="b" aria-label="Step B2 done"><span class="sid">B2</span><div><b>Make the links between your files relative.</b><span>Every reference from one file to another should be a path inside the folder, such as <code>style.css</code> or <code>data/plays.csv</code>. None should start with <code>C:&#92;</code>, <code>/Users</code> or a slash. <a href="prompts.html#prompt-2">Prompt 2</a> asks your AI assistant to check them all. <a class="why" href="guide.html#b2">Why?</a></span></div></li><li><input type="checkbox" id="chk-b3" data-step="b3" data-part="b" aria-label="Step B3 done"><span class="sid">B3</span><div><b>Take out what cannot be public.</b><span>Remove partner and licensed data, including exports and screenshots. Remove passwords and keys. Replace images you do not have permission to use. Keep only public or invented data. <a class="why" href="guide.html#b3">Why?</a></span></div></li><li><input type="checkbox" id="chk-b4" data-step="b4" data-part="b" aria-label="Step B4 done"><span class="sid">B4</span><div><b>Test it.</b><span>Double-click <code>index.html</code> and check that everything still works. <a class="why" href="guide.html#b4">Why?</a></span></div></li></ol>
+<p class="more">What is happening, why, and other ways: <a href="guide.html#part-b">annotated guide, Part B</a></p>
+</section>
+<section class="qpart" id="part-c" aria-labelledby="part-c-t">
+<div class="part-head"><span class="pl">C</span><h2 id="part-c-t">Publish with GitHub Pages</h2><p class="time">About 10 minutes. Needs GitHub Pro from Part A.</p><span class="prog" data-prog="c" aria-live="polite"></span></div>
+<ol class="qsteps chk"><li><input type="checkbox" id="chk-c1" data-step="c1" data-part="c" aria-label="Step C1 done"><span class="sid">C1</span><div><b>Create a private repository.</b><span>On GitHub, open the + menu and choose New repository. Give it a lowercase name with hyphens, choose Private, add a README, and create it. <a class="why" href="guide.html#c1">Why?</a></span></div></li><li><input type="checkbox" id="chk-c2" data-step="c2" data-part="c" aria-label="Step C2 done"><span class="sid">C2</span><div><b>Upload your files.</b><span>Choose Add file, then Upload files. Drag in the contents of your folder, not the folder itself, so <code>index.html</code> sits at the top level. Write the message &ldquo;First upload&rdquo; and choose Commit changes. <a class="why" href="guide.html#c2">Why?</a></span></div></li><li><input type="checkbox" id="chk-c3" data-step="c3" data-part="c" aria-label="Step C3 done"><span class="sid">C3</span><div><b>Turn on Pages.</b><span>Open Settings, then Pages. Under Source choose Deploy from a branch, pick <code>main</code> and <code>/ (root)</code>, and save. If the page offers only an upgrade, Pro is not active yet: go to Part N. <a class="why" href="guide.html#c3">Why?</a></span></div></li><li><input type="checkbox" id="chk-c4" data-step="c4" data-part="c" aria-label="Step C4 done"><span class="sid">C4</span><div><b>Open your link.</b><span>Wait a minute or two, reload the Pages settings, and open the address shown at the top. It looks like <code>yourname.github.io/repository-name</code>. <a class="why" href="guide.html#c4">Why?</a></span></div></li><li><input type="checkbox" id="chk-c5" data-step="c5" data-part="c" aria-label="Step C5 done"><span class="sid">C5</span><div><b>Check it, then share it.</b><span>Open the link on your phone. Then add the link to your README and to your Box submission. <a class="why" href="guide.html#c5">Why?</a></span></div></li></ol>
+<p class="more">What is happening, why, and other ways: <a href="guide.html#part-c">annotated guide, Part C</a></p>
+</section>
+<section class="qpart alt" id="part-n" aria-labelledby="part-n-t">
+<div class="part-head"><span class="pl">N</span><h2 id="part-n-t">Publish with Netlify instead</h2><p class="time">About 5 minutes. For anyone whose GitHub Pro is not active yet.</p><span class="prog" data-prog="n" aria-live="polite"></span></div>
+<ol class="qsteps chk"><li><input type="checkbox" id="chk-n1" data-step="n1" data-part="n" aria-label="Step N1 done"><span class="sid">N1</span><div><b>Create a free Netlify account and sign in.</b><span>Go to <code>app.netlify.com</code>. <a class="why" href="guide.html#n1">Why?</a></span></div></li><li><input type="checkbox" id="chk-n2" data-step="n2" data-part="n" aria-label="Step N2 done"><span class="sid">N2</span><div><b>Drag your project folder onto the Drop page.</b><span>Open <code>app.netlify.com/drop</code> and drag the folder in. <code>index.html</code> should be at the top level of that folder. <a class="why" href="guide.html#n2">Why?</a></span></div></li><li><input type="checkbox" id="chk-n3" data-step="n3" data-part="n" aria-label="Step N3 done"><span class="sid">N3</span><div><b>Make sure the project is public.</b><span>On a new Netlify account a project can start out private, which means only you can open it. Open Project configuration, then General, Visitor access and Project visibility. If it does not say Public, choose Edit visibility, select Public and save. <a class="why" href="guide.html#n3">Why?</a></span></div></li><li><input type="checkbox" id="chk-n4" data-step="n4" data-part="n" aria-label="Step N4 done"><span class="sid">N4</span><div><b>Open the link, check it, then share it.</b><span>Open the <code>netlify.app</code> address on your phone. You can rename the project in its settings for a readable address. Then add the link to your Box submission. <a class="why" href="guide.html#n4">Why?</a></span></div></li></ol>
+<p class="more">What is happening, why, and other ways: <a href="guide.html#part-n">annotated guide, Part N</a></p>
+</section>
+<section class="qpart" id="part-d" aria-labelledby="part-d-t">
+<div class="part-head"><span class="pl">D</span><h2 id="part-d-t">Update your site</h2><p class="time">A few minutes each time.</p><span class="prog" data-prog="d" aria-live="polite"></span></div>
+<ol class="qsteps chk"><li><input type="checkbox" id="chk-d1" data-step="d1" data-part="d" aria-label="Step D1 done"><span class="sid">D1</span><div><b>Change a file.</b><span>On GitHub, open the file, choose the pencil and edit it. Or choose Add file, then Upload files, to replace a file with a corrected one of the same name. <a class="why" href="guide.html#d1">Why?</a></span></div></li><li><input type="checkbox" id="chk-d2" data-step="d2" data-part="d" aria-label="Step D2 done"><span class="sid">D2</span><div><b>Commit with a message.</b><span>Say what changed, for example &ldquo;Fix the page title&rdquo;. <a class="why" href="guide.html#d2">Why?</a></span></div></li><li><input type="checkbox" id="chk-d3" data-step="d3" data-part="d" aria-label="Step D3 done"><span class="sid">D3</span><div><b>Reload your site.</b><span>Give it a minute or two. If the old version still shows, reload with Ctrl+Shift+R, or Cmd+Shift+R on a Mac. <a class="why" href="guide.html#d3">Why?</a></span></div></li><li><input type="checkbox" id="chk-d4" data-step="d4" data-part="d" aria-label="Step D4 done"><span class="sid">D4</span><div><b>Look back when you need to.</b><span>Choose the clock icon above the file list to see every checkpoint. Open one to see the files as they were. <a class="why" href="guide.html#d4">Why?</a></span></div></li></ol>
+<p class="more">What is happening, why, and other ways: <a href="guide.html#part-d">annotated guide, Part D</a></p>
+</section>
+<p class="more"><button class="plain" type="button" data-reset>Clear all my ticks</button></p>
+<section class="qpart" id="fixes" aria-labelledby="fixes-t">
+<div class="part-head"><span class="pl">?</span><h2 id="fixes-t">If the page does not load</h2><p class="time">The usual causes, most common first. <a href="prompts.html#prompt-7">Prompt 7</a> helps with the rest.</p></div>
+<ul class="fixes"><li><b>The address shows a 404 page.</b><span>The main file is not at the top level, or is not named <code>index.html</code> in lowercase.</span></li><li><b>Images or styles are missing.</b><span>File names are case-sensitive online. <code>Logo.PNG</code> and <code>logo.png</code> are different files.</span></li><li><b>It works only on your laptop.</b><span>The code points to a place on your computer, such as <code>C:&#92;Users&#92;&hellip;</code>, or uses a path that starts with a slash. Use a relative path inside the folder, such as <code>data/plays.csv</code>.</span></li><li><b>The old version still shows.</b><span>Wait a minute or two, then reload with Ctrl+Shift+R, or Cmd+Shift+R on a Mac.</span></li><li><b>The Pages settings offer only an upgrade.</b><span>GitHub Pro is not active on your account yet. Use Part N tonight, or wait for the Pack.</span></li><li><b>Your Netlify link asks visitors to sign in.</b><span>The project is still private. Make it public with step N3.</span></li></ul>
+</section>
+<div class="two">
+<section class="qpart" aria-labelledby="py-t">
+<h2 id="py-t">If your project runs Python</h2>
+<p>GitHub Pages and Netlify cannot run Python. Submit the project in Box with a recorded demo, or follow <a href="guide.html#part-p">Part P of the annotated guide</a> to put it on Streamlit.</p>
+</section>
+<section class="qpart" aria-labelledby="ow-t">
+<h2 id="ow-t">Other ways to host</h2>
+<p>These steps use GitHub Pages because your files, their history and the site stay in one place. Netlify, Cloudflare Pages and Vercel host the same kind of project in much the same way. The <a href="guide.html#options">annotated guide compares the options</a>.</p>
+</section>
+<section class="qpart" aria-labelledby="ai-t">
+<h2 id="ai-t">Let your AI assistant help</h2>
+<p>An assistant can check your paths, look for keys and write invented data. <a href="prompts.html">Prompts and tips</a> has prompts you can copy.</p>
+</section>
+<section class="qpart" aria-labelledby="dom-t">
+<h2 id="dom-t">A domain of your own</h2>
+<p>Optional, once the site is live. The Pack pays for the first year. <a href="domain.html">A domain of your own</a> has the steps.</p>
+</section>
+</div>
+</main>
+<footer><p>Made for the INST309 hosting workshop, Fall 2026. This site is itself a files-only project: five HTML pages, one style sheet and one script, published with GitHub Pages. Hosting services change their screens and plans, so check a step against what you see.</p></footer>
+</div>
+<script src="site.js"></script>
+</body>
+</html>
